@@ -1,0 +1,227 @@
+/* Impôt GenZ Design System - Light Professional */
+
+:root {
+  --bg: #ffffff;
+  --surface: #f8f9fa;
+  --surface-hover: #f1f3f5;
+  --text: #1a1a1a;
+  --text-secondary: #6c757d;
+  --accent: #c41e3a;
+  --maple: #c41e3a;
+  --border: #e9ecef;
+  --radius: 28px;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.app {
+  position: relative;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.status-bar, .login-container, .home-container {
+  position: relative;
+  z-index: 1;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 24px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px 60px;
+  text-align: center;
+}
+
+.mascot-placeholder {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  border: 3px solid #fff;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.logo span {
+  color: var(--maple);
+}
+
+.tagline {
+  color: var(--text-secondary);
+  font-size: 18px;
+  margin-bottom: 48px;
+}
+
+.buttons {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--surface-hover);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn .icon {
+  font-size: 20px;
+  width: 24px;
+  text-align: center;
+}
+
+.btn-continue {
+  background: var(--maple);
+  color: #fff;
+  border: none;
+  margin-top: 12px;
+  font-size: 18px;
+  padding: 18px;
+}
+
+.btn-continue:hover {
+  background: #a01830;
+}
+
+.typing-container {
+  margin-top: 32px;
+  min-height: 28px;
+  font-size: 16px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.cursor {
+  animation: blink 1s infinite;
+  color: var(--maple);
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.legal {
+  margin-top: auto;
+  font-size: 12px;
+  color: var(--text-secondary);
+  max-width: 300px;
+  line-height: 1.4;
+  padding-top: 40px;
+}
+
+/* Home screen */
+.home-container {
+  display: none;
+  flex-direction: column;
+  height: 100vh;
+  padding: 0;
+  background: #ffffff;
+}
+
+.home-header {
+  padding: 20px 24px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.home-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.home-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background: #f8f9fa;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0 24px;
+  background: #ffffff;
+  border-top: 1px solid var(--border);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 12px;
+}
+
+.nav-item.active {
+  color: var(--maple);
+}
+
+.nav-icon {
+  font-size: 22px;
+}
